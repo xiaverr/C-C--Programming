@@ -1,0 +1,1 @@
+del /s /q E:\lanqiao\*.exe
